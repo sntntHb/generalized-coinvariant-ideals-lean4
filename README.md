@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234829-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4829)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of the Section 7 open problem on homogeneous ($I^h_{n,k}$) and power-sum ($I^p_{n,k}$) generalized coinvariant ideals from James Haglund, Brendon Rhoades, and Mark Shimozono, *Ordered set partitions, generalized coinvariant algebras, and the Delta Conjecture* (`arXiv:1609.07575`, *Adv. Math.* 329, 2018, pp. 851–915; `FORM-22100`).
 
