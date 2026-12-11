@@ -1,0 +1,23 @@
+{
+  "title": "Homogeneous and Power-Sum Generalized Coinvariant Ideals (arXiv:1609.07575, Section 7) in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of the Section 7 open problem on homogeneous ($I^h_{n,k}$) and power-sum ($I^p_{n,k}$) generalized coinvariant ideals from James Haglund, Brendon Rhoades, and Mark Shimozono, Ordered set partitions, generalized coinvariant algebras, and the Delta Conjecture (arXiv:1609.07575, Adv. Math. 329, 2018, pp. 851–915; FORM-22100).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1609.07575",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
